@@ -1,5 +1,5 @@
-# Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 
+# Ex. No:5  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
+### DATE: 8.12.2026
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -60,8 +60,31 @@
 
 ## Output:
 
-### Name: 
-### Register Number:
+<img width="1042" height="503" alt="image" src="https://github.com/user-attachments/assets/c8829201-be8d-4a3b-baea-f28f04c027e5" />
+
+### X-AXIS ASSEMBLY:
+
+<img width="1047" height="553" alt="image" src="https://github.com/user-attachments/assets/31f5af73-3a31-4a9f-b085-fa1435e96fe7" />
+
+
+### Y-AXIS ASSEMBLY:
+
+<img width="1042" height="585" alt="image" src="https://github.com/user-attachments/assets/fc0ecbf1-5f75-40a2-92c1-95dcbacf9a02" />
+
+
+### Z-AXIS ASSEMBLY:
+
+<img width="1041" height="543" alt="image" src="https://github.com/user-attachments/assets/ae7aee7b-5e87-465f-bcf5-d955e1e4ad0c" />
+
+
+### COMPLETE ASSEMBLY:
+
+<img width="1032" height="556" alt="image" src="https://github.com/user-attachments/assets/340efed7-1d62-4115-8b7c-f897f358cde2" />
+
+
+
+### Name: Antony Aswin Kumar L
+### Register Number: 212225040024
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
